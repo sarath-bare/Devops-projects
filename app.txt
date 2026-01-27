@@ -1,0 +1,2 @@
+This is my first Git DevOps project
+Day 2 – Git Basics
